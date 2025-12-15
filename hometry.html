@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Picora Photobooth</title>
+<title>Photobooth</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+   
+  <style>
+
+body {
+  background-color: #FFF8F8;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* ========== HEADER / NAVBAR ========== */
+
+/* ========== HERO SECTION ========== */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+.hero-content h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+
+
+/* ========== PAKET PREVIEW ========== */
+.paket-preview {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.paket-preview h2 {
+  font-size: 2rem;
+  color: #b380ff;
+  margin-bottom: 35px;
+}
+
+.paket-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.paket-card {
+  background-color: #fff;
+  border-radius: 20px;
+  width: 250px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.paket-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.paket-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 12px;
+}
+
+.paket-card h3 {
+  color: #b380ff;
+  font-weight: 600;
+}
+
+.see-more-btn {
+  margin-top: 30px;
+  background-color: #b380ff;
+  color: #333;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.see-more-btn:hover {
+  background-color: #F9E4E8;
+}
+
+/* ========== TESTIMONI PREVIEW ========== */
+.testimoni-preview {
+  background-color: #FFF0F2;
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.testimoni-preview h2 {
+  font-size: 2rem;
+  color: #b380ff;
+  margin-bottom: 35px;
+}
+
+.testi-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.testi-card {
+  background: #fff;
+  border-radius: 20px;
+  width: 250px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testi-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.testi-card p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #FCE4EC;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="header">
+        <nav class="logo">
+        <a href="hometry.html">
+        <img src="image/logoku2.png">
+        </a>
+        </nav>
+        <nav class="navi">
+        <a href="hometry.html">Home</a> 
+        <a href="paket2.html">Paket</a> 
+        <a href="booking.php">Booking</a>  
+        <a href="testimoni.html">Testimoni</a>
+        </nav>
+    </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <video autoplay loop muted playsinline>
+      <source src="video/gif2.mp4" type="video/mp4">
+    </video>
+    <div class="hero-content">
+      <h2>Setiap Senyum Adalah Cerita</h2>
+      <p>Picora Siap Membantu Kamu Mengabadikannya!</p>
+      <div class="capture">
+        <a href="booking.html" class="capture-btn">
+            <i class="fas fa-camera"></i> Capture It Now!
+        </a>
+        </div>
+    </div>
+  </section>
+
+  <!-- Paket Preview -->
+  <section class="paket-preview">
+    <h2>Paket Kami</h2>
+    <div class="paket-container">
+      <div class="paket-card" onclick="window.location.href='paket2.html'">
+     
+        <h3>Couple Box</h3>
+        <p>Simple tapi tetap berkesan 💕</p>
+      </div>
+      <div class="paket-card" onclick="window.location.href='paket2.html'">
+        <h3>Besties Box</h3>
+        <p>Lebih banyak pose, lebih banyak kenangan ✨</p>
+      </div>
+      <div class="paket-card" onclick="window.location.href='paket2.html'">
+        <h3>Party Package</h3>
+        <p>All-out experience untuk momen spesialmu 💫</p>
+      </div>
+    </div>
+    <button class="see-more-btn" onclick="window.location.href='paket2.html'">
+      Lihat Semua Paket →
+    </button>
+  </section>
+
+  <!-- Testimoni Preview -->
+  <section class="testimoni-preview">
+    <h2>Kata Mereka</h2>
+    <div class="testi-container">
+      <div class="testi-card" onclick="window.location.href='testimoni.html'">
+        <p>"Kualitas fotonya bagus banget."</p>
+        <span>- Nency</span>
+      </div>
+      <div class="testi-card" onclick="window.location.href='testimoni.html'">
+        <p>"Tempatnya cozy buat foto-foto"</p>
+        <span>- Kaira</span>
+      </div>
+      <div class="testi-card" onclick="window.location.href='testimoni.html'">
+        <p>"Udah repeat order berkali-kali"</p>
+        <span>- Zara</span>
+      </div>
+    </div>
+    <button class="see-more-btn" onclick="window.location.href='testimoni.html'">
+      Lihat Semua Testimoni →
+    </button>
+  </section>
+
+ <footer class="footer">
+        <div class="icon-info">
+         <div class="social-icons">
+            <a href="https://instagram.com/zkaista" target="_blank">
+            <i class="fab fa-instagram"></i>
+            </a>
+            <a href="mailto:24051214081@mhs.unesa.ac.id">
+            <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://wa.me/6282244609300" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.tiktok.com/@zakiiiara" target="_blank">
+            <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+        <div class="info">
+            <p>🕒 Setiap Hari, 08.00 - 21.00 WIB</p>
+            <p>📍 Jl. Ketintang No. 12, Surabaya</p>
+        </div>
+        </div>
+    </footer>
+  <script src="script.js"></script>
+</body>
+</html>

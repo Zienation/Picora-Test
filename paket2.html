@@ -1,0 +1,170 @@
+<!DOCTYPE html> 
+<html lang="id"> 
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Paket Photobooth</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+        <header class="header">
+        <nav class="logo">
+        <a href="hometry.html">
+        <img src="image/logoku2.png">
+        </a>
+        </nav>
+        <nav class="navi">
+        <a href="hometry.html">Home</a> 
+        <a href="paket2.html">Paket</a> 
+        <a href="booking.php">Booking</a>  
+        <a href="testimoni.html">Testimoni</a>
+        </nav>
+    </header>
+
+    <section id="paket2" class="paket2">
+        <h2><span>Halo,</span> Silahkan Pilih Paket!</h2>
+        <p>Abadikan momenmu dengan pilihan paket photobooth kami ✨</p>
+
+        <div class="paket2-grid" id="paket2Grid">
+            
+            <div class="paket2-card">
+                <h3>Couple Box</h3>
+                <p>(2 Orang)</p>
+                <p>Waktu 5 detik per foto<br>2 cetak foto 4R + soft file</p>
+                <p class="harga">Rp. 30.000</p>
+                <div class="bg-option">
+                    <span class="pink"></span><span class="purple"></span><span class="white"></span>
+                </div>
+            </div>
+
+            <div class="paket2-card">
+                <h3>Besties Box</h3>
+                <p>(5 Orang)</p>
+                <p>Waktu 5 detik per foto<br>5 cetak foto 4R + soft file</p>
+                <p class="harga">Rp. 75.000</p>
+                <div class="bg-option">
+                    <span class="pink"></span><span class="purple"></span><span class="white"></span>
+                </div>
+            </div>
+
+            <div class="paket2-card">
+                <h3>Couple Package</h3>
+                <p>(2 Orang)</p>
+                <p>20 menit sesi foto<br>2 cetak foto 4R + soft file</p>
+                <p class="harga">Rp. 60.000</p>
+                <div class="bg-option">
+                    <span class="pink"></span><span class="purple"></span><span class="white"></span>
+                </div>
+            </div>
+
+            <div class="paket2-card">
+                <h3>Besties Package</h3>
+                <p>(20 Orang)</p>
+                <p>20 menit sesi foto<br>20 cetak foto 4R + soft file</p>
+                <p class="harga">Rp. 150.000</p>
+                <div class="bg-option">
+                    <span class="pink"></span><span class="purple"></span><span class="white"></span>
+                </div>
+            </div>
+
+            <div class="paket2-card">
+                <h3>Squad Package</h3>
+                <p>(8 Orang)</p>
+                <p>40 menit sesi foto<br>8 cetak foto 4R + soft file</p>
+                <p class="harga">Rp. 250.000</p>
+                <div class="bg-option">
+                    <span class="pink"></span><span class="purple"></span><span class="white"></span>
+                </div>
+            </div>
+
+            <div class="paket2-card">
+                <h3>Party Package</h3>
+                <p>(11 Orang)</p>
+                <p>40 menit sesi foto<br>11 cetak foto 4R + soft file</p>
+                <p class="harga">Rp. 350.000</p>
+                <div class="bg-option">
+                    <span class="pink"></span><span class="purple"></span><span class="white"></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-controls2">
+            </div>
+    </section>
+
+    <footer class="footer">
+        <div class="icon-info">
+         <div class="social-icons">
+            <a href="https://instagram.com/zkaista" target="_blank">
+            <i class="fab fa-instagram"></i>
+            </a>
+            <a href="mailto:24051214081@mhs.unesa.ac.id">
+            <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://wa.me/6282244609300" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.tiktok.com/@zakiiiara" target="_blank">
+            <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+        <div class="info">
+            <p>🕒 Setiap Hari, 08.00 - 21.00 WIB</p>
+            <p>📍 Jl. Ketintang No. 12, Surabaya</p>
+        </div>
+        </div>
+        <div class="testimoni">
+            <h3>Testimoni :</h3>
+            <div class="testimoni-box">
+            <div class="box">Nawa <br> <span>"Kualitas fotonya bagus banget"</span></div>
+            <button class="next-btn" onclick="nextTestimonial()">&#187;</button>   
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const paketCards = document.querySelectorAll('.paket-card');
+        const paketGrid = document.getElementById('paketGrid');
+
+        // Tambahkan event listener untuk setiap kartu paket
+        paketCards.forEach(card => {
+            card.addEventListener('click', (event) => {
+                // 1. Hapus kelas 'active' dari semua kartu paket
+                paketCards.forEach(c => c.classList.remove('active'));
+                
+                // 2. Tambahkan kelas 'active' ke kartu yang baru diklik
+                event.currentTarget.classList.add('active');
+                
+                // Opsional: Gulir kartu yang diklik ke tengah agar terlihat jelas
+                // bisa menghapus bagian ini jika tidak ingin ada scroll otomatis
+                const cardWidth = event.currentTarget.offsetWidth;
+                const gridWidth = paketGrid.offsetWidth;
+                const scrollLeftPos = event.currentTarget.offsetLeft - (gridWidth / 2) + (cardWidth / 2);
+            
+                paketGrid.scroll({
+                    left: scrollLeftPos,
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Inisialisasi: Pilih kartu pertama agar terlihat 'aktif' saat pertama kali dimuat
+        document.addEventListener('DOMContentLoaded', () => {
+             if (paketCards.length > 0) {
+                 paketCards[0].classList.add('active');
+             }
+        });
+        
+        // Fungsi nextTestimonial (tetap sama)
+        function nextTestimonial() {
+            console.log("Next Testimonial clicked.");
+        }
+    </script>
+    <script src="testimoni.js"></script>
+
+    </body>
+</html>
